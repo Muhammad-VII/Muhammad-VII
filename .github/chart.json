@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "contributions.svg",
+  "growingAnimation": true,
+  "backgroundColor": "#0e1118",
+  "foregroundColor": "#eceff7",
+  "strongColor": "#ffb547",
+  "weakColor": "#9aa3b8",
+  "radarColor": "#ffb547",
+  "contribColors": ["#1d2230", "#5a4320", "#94692a", "#cf9238", "#ffb547"]
+}

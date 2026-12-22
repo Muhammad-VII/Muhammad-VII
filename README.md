@@ -1,145 +1,131 @@
-<a href="https://mohammedakmal.dev">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/intro-still.webp">
-    <img src="media/intro.webp" width="100%" alt="Mohammed Akmal. Software engineer, frontend first. Code on a monitor turns into a finished page while night over the city turns to morning.">
-  </picture>
-</a>
+<img src="assets/header.svg" width="100%" alt="Mohammed Akmal, software engineer, frontend first. A graph runs from TypeScript and Node.js through Angular to web, iOS and Android.">
 
-<br>
+<p align="center">
+  <a href="https://mohammedakmal.dev"><img src="https://img.shields.io/badge/Portfolio-ffb547?style=for-the-badge&logo=googlechrome&logoColor=0e1118" alt="Portfolio"></a>
+  <a href="https://mohammedakmal.dev/mohammed-akmal-cv.pdf"><img src="https://img.shields.io/badge/CV-171b26?style=for-the-badge&logo=readdotcv&logoColor=ffb547" alt="CV"></a>
+  <a href="https://www.linkedin.com/in/ngxakmal/"><img src="https://img.shields.io/badge/LinkedIn-171b26?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://wa.me/201012114928?text=Hi%20Mohammed%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20talk."><img src="https://img.shields.io/badge/WhatsApp-171b26?style=for-the-badge&logo=whatsapp&logoColor=ffb547" alt="WhatsApp"></a>
+  <a href="https://mohammedakmal.dev/#contact"><img src="https://img.shields.io/badge/Email-171b26?style=for-the-badge&logo=maildotru&logoColor=ffb547" alt="Email"></a>
+</p>
 
-I'm Mohammed, a senior software engineer in Cairo. For more than five years I have built web and mobile products with Angular: telecom platforms, payment checkouts, property search, online learning. When the work goes past the browser, I follow it there with Node.js and NestJS.
+<img src="assets/editor.svg" width="100%" alt="A code editor types out a signal: role, software engineer, frontend first. Base, Cairo, Egypt. Experience, 5+ years. Ships to web, iOS and Android. Works in telecom, payments and property. A terminal then builds web, iOS and Android.">
 
-**[Portfolio](https://mohammedakmal.dev)** &nbsp;·&nbsp; **[CV](https://mohammedakmal.dev/mohammed-akmal-cv.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ngxakmal/)** &nbsp;·&nbsp; **[Email](https://mohammedakmal.dev/#contact)** &nbsp;·&nbsp; **[WhatsApp](https://wa.me/201012114928?text=Hi%20Mohammed%2C%20I%20saw%20your%20GitHub%20profile%20and%20would%20like%20to%20talk.)**
-
-Open to senior roles and freelance projects.
-
-<br>
-
-## Selected work
-
-The source code belongs to the companies, so here is what each product does and what I did on it.
+## What I can do for a product
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mohammedakmal.dev/#deal-app">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="media/deal-app-still.webp">
-          <img src="media/deal-app.webp" width="100%" alt="A villa at dusk. Its rooms light up one after another.">
-        </picture>
-      </a>
-      <h3>Deal App</h3>
-      <p>Property search for the Gulf, on the web, iOS and Android from one codebase. I work on server rendering, speed and search visibility.</p>
-      <p><sub>Angular SSR, Ionic, Capacitor</sub></p>
+      <img src="assets/signals.svg" width="100%" alt="One signal changes. Only the total, the pay button and the cart badge update, the rest of the page does not run.">
+      <h3>Screens that update only what changed</h3>
+      <p>Angular Signals, zoneless change detection, RxJS and NgRx, used where each one fits.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://mohammedakmal.dev/#one-hub">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="media/one-hub-still.webp">
-          <img src="media/one-hub.webp" width="100%" alt="A dark control room. Separate screens light up and join into one picture of a road at sunset.">
-        </picture>
-      </a>
-      <h3>One Hub, Etisalat Misr</h3>
-      <p>The internal platform for sales and support teams. I led its move into an Nx monorepo with microfrontends, so teams could release on their own.</p>
-      <p><sub>Angular, Nx, Module Federation, Keycloak</sub></p>
+      <img src="assets/nx.svg" width="100%" alt="A change in one library rebuilds only the apps that use it. Everything else comes from cache.">
+      <h3>Codebases that many teams can share</h3>
+      <p>Nx monorepos, enforced boundaries and microfrontends. I led this move for an internal platform at Etisalat Misr.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mohammedakmal.dev/#kashier">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="media/kashier-still.webp">
-          <img src="media/kashier.webp" width="100%" alt="A card taps a payment terminal and the screen turns to Approved.">
-        </picture>
-      </a>
-      <h3>Kashier</h3>
-      <p>A payment gateway for cards, Meeza and wallets. I rebuilt parts of the sign-in and checkout experience.</p>
-      <p><sub>Angular, NgRx, Nx</sub></p>
+      <img src="assets/ssr.svg" width="100%" alt="Two pages load side by side. The server-rendered page shows its content first, while the browser-only page is still blank.">
+      <h3>Pages that people and Google see fast</h3>
+      <p>Server rendering, hydration and Core Web Vitals. I cut load time by 35% at Zedny.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://mohammedakmal.dev/#zedny">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="media/zedny-still.webp">
-          <img src="media/zedny.webp" width="100%" alt="A lecture hall screen changes from React to Angular, then to 35% less load time.">
-        </picture>
-      </a>
-      <h3>Zedny</h3>
-      <p>An online learning platform. I led the full move from React to Angular and cut load time by 35%.</p>
-      <p><sub>Angular, Azure Blob Storage, Paymob</sub></p>
+      <img src="assets/one-codebase.svg" width="100%" alt="One change in a shared codebase appears on the web, iOS and Android at the same time.">
+      <h3>One codebase for web, iOS and Android</h3>
+      <p>Ionic and Capacitor with Angular, including Arabic and English layouts in both directions.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://mohammedakmal.dev/#hoqol">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="media/hoqol-still.webp">
-          <img src="media/hoqol.webp" width="100%" alt="Fresh vegetables and fruit fall over a green field at sunrise.">
-        </picture>
-      </a>
-      <h3>Hoqol حقول</h3>
-      <p>An organic food shop for Saudi Arabia, with every screen in Arabic and English and checkout with Mada and Apple Pay.</p>
-      <p><sub>Angular, Ionic, right-to-left layouts</sub></p>
+      <img src="assets/payments.svg" width="100%" alt="A customer taps Pay twice. Both requests carry the same key, so the server charges once.">
+      <h3>Checkouts that survive a double tap</h3>
+      <p>Checkout and sign-in at Kashier, and payment integrations with Paymob, Mada and Apple Pay.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://mohammedakmal.dev/#showroom">
-        <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="media/showroom-still.webp">
-          <img src="media/showroom.webp" width="100%" alt="An armchair in a sunlit showroom changes color from rust to green, blue and yellow.">
-        </picture>
-      </a>
-      <h3>Showroom</h3>
-      <p>Software that lets shops sell one catalogue on the web and on mobile. I built the shared component library behind it.</p>
-      <p><sub>Angular, Ionic, Nx, AWS</sub></p>
+      <img src="assets/ai-review.svg" width="100%" alt="An AI draft uses a loose type. A review replaces it with a strict one before it ships.">
+      <h3>AI speed, with a human review</h3>
+      <p>I use AI for drafts, tests, debugging and refactoring. I read every line before it ships.</p>
     </td>
   </tr>
 </table>
 
+## My tools
+
+**Frontend**
+
+![Angular](https://img.shields.io/badge/Angular-171b26?style=for-the-badge&logo=angular&logoColor=ff5c7a)
+![TypeScript](https://img.shields.io/badge/TypeScript-171b26?style=for-the-badge&logo=typescript&logoColor=5aa2ff)
+![RxJS](https://img.shields.io/badge/RxJS-171b26?style=for-the-badge&logo=reactivex&logoColor=f06bc4)
+![NgRx](https://img.shields.io/badge/NgRx-171b26?style=for-the-badge&logo=ngrx&logoColor=d58be0)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-171b26?style=for-the-badge&logo=tailwindcss&logoColor=38bdf8)
+![PrimeNG](https://img.shields.io/badge/PrimeNG-171b26?style=for-the-badge&logo=primeng&logoColor=ff5c7a)
+![React](https://img.shields.io/badge/React-171b26?style=for-the-badge&logo=react&logoColor=61dafb)
+
+**Mobile**
+
+![Ionic](https://img.shields.io/badge/Ionic-171b26?style=for-the-badge&logo=ionic&logoColor=6f9dff)
+![Capacitor](https://img.shields.io/badge/Capacitor-171b26?style=for-the-badge&logo=capacitor&logoColor=53b9ff)
+![App Store](https://img.shields.io/badge/App_Store-171b26?style=for-the-badge&logo=appstore&logoColor=53b9ff)
+![Google Play](https://img.shields.io/badge/Google_Play-171b26?style=for-the-badge&logo=googleplay&logoColor=63d69f)
+
+**Architecture and quality**
+
+![Nx](https://img.shields.io/badge/Nx-171b26?style=for-the-badge&logo=nx&logoColor=eceff7)
+![Module Federation](https://img.shields.io/badge/Module_Federation-171b26?style=for-the-badge&logo=webpack&logoColor=8dd6f9)
+![Vite](https://img.shields.io/badge/Vite-171b26?style=for-the-badge&logo=vite&logoColor=a78bfa)
+![Jest](https://img.shields.io/badge/Jest-171b26?style=for-the-badge&logo=jest&logoColor=f0718a)
+![Vitest](https://img.shields.io/badge/Vitest-171b26?style=for-the-badge&logo=vitest&logoColor=a3d64a)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-171b26?style=for-the-badge&logo=lighthouse&logoColor=ff8a65)
+
+**Backend and cloud**
+
+![Node.js](https://img.shields.io/badge/Node.js-171b26?style=for-the-badge&logo=nodedotjs&logoColor=7cc46f)
+![NestJS](https://img.shields.io/badge/NestJS-171b26?style=for-the-badge&logo=nestjs&logoColor=ff5c7a)
+![SQL and NoSQL](https://img.shields.io/badge/SQL_and_NoSQL-171b26?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-171b26?style=for-the-badge&logo=firebase&logoColor=ffb547)
+![Keycloak](https://img.shields.io/badge/Keycloak-171b26?style=for-the-badge&logo=keycloak&logoColor=9ad0ff)
+![AWS S3](https://img.shields.io/badge/AWS_S3-171b26?style=for-the-badge)
+![Azure Blob Storage](https://img.shields.io/badge/Azure_Blob_Storage-171b26?style=for-the-badge)
+
+## Can you spot the bug?
+
+This checkout works in every demo. In production, a customer can pay twice.
+
+```ts
+pay$ = this.payClicks$.pipe(
+  switchMap(() => this.http.post<Receipt>('/api/pay', this.order()))
+);
+```
+
+<details>
+<summary><b>Show the answer</b></summary>
+
 <br>
 
-## How I work with AI
+`switchMap` cancels the first request when the customer taps again. It only stops the browser from listening: the server may already have taken the money, and the second tap sends a new payment.
 
-<a href="https://mohammedakmal.dev/#ai">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/ai-review-still.webp">
-    <img src="media/ai-review.webp" width="100%" alt="AI writes the draft, I own the result. A printed first draft of a payment service is corrected in red pencil, printed again and marked good to ship.">
-  </picture>
-</a>
+```ts
+pay$ = this.payClicks$.pipe(
+  exhaustMap(() =>
+    this.http.post<Receipt>('/api/pay', this.order(), {
+      headers: { 'Idempotency-Key': this.order().id }
+    })
+  )
+);
+```
 
-AI tools help me with debugging, tests, refactoring and first drafts. They save me real time. They do not know what a second tap on Pay costs a customer, so I read every line before it ships.
+`exhaustMap` ignores new taps while a payment is running. The key lets the server recognize a retry of the same order, so a lost connection does not charge twice either.
 
-<br>
+Found it before opening this? [We should talk.](https://mohammedakmal.dev/#contact)
 
-## What I work with
+</details>
 
-- **Every day:** Angular, TypeScript, Signals, RxJS, NgRx, Ionic, Capacitor, Tailwind CSS
-- **Large codebases:** Nx monorepos, Module Federation, shared component libraries, Jest, Vitest
-- **Speed and search:** Server rendering, hydration, Core Web Vitals, structured data
-- **Past the browser:** Node.js, NestJS, SQL and NoSQL databases, Keycloak, Firebase, AWS S3, Azure Blob Storage
-
-<br>
-
-## Recent writing
+## Fresh from the blog
 
 - [Angular 22: what changed and what to upgrade first](https://mohammedakmal.dev/blog/angular-22-upgrade-guide)
 - [AI coding agents in a frontend team: what I hand over and what I check](https://mohammedakmal.dev/blog/ai-coding-agents-code-review)
 - [Angular Signal Forms: a practical guide with validation and migration](https://mohammedakmal.dev/blog/angular-signal-forms-guide)
-- [Scroll animations in 2026: what CSS can do now](https://mohammedakmal.dev/blog/css-scroll-driven-animations)
 
-[All guides](https://mohammedakmal.dev/blog)
-
-<br>
-
-<details>
-<summary><b>Where I have worked</b></summary>
-
-<br>
-
-| Company | Role | Dates |
-| :-- | :-- | :-- |
-| Deal App | Senior Frontend Engineer | December 2024 to present |
-| Etisalat Misr | Senior Frontend Engineer | March to December 2024 |
-| Kashier | Frontend Engineer | February to March 2024 |
-| Zedny | Frontend Developer | May 2023 to February 2024 |
-| Maxim Investment Group | Frontend Developer | September 2021 to January 2023 |
-
-</details>
+Open to senior roles and freelance projects. [Tell me what you are building.](https://mohammedakmal.dev/#contact)
