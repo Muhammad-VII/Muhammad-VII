@@ -18,11 +18,11 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
-      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+      - name: Draw the chart
+        run: node .github/chart.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: .github/chart.json
       - name: Save the chart
         run: |
           git config user.name github-actions
