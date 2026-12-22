@@ -122,6 +122,10 @@ Found it before opening this? [We should talk.](https://mohammedakmal.dev/#conta
 
 </details>
 
+## My year in code
+
+<img src="profile-3d-contrib/contributions.svg" width="100%" alt="A 3D chart of my GitHub contributions over the last year, redrawn every day.">
+
 ## Fresh from the blog
 
 - [Angular 22: what changed and what to upgrade first](https://mohammedakmal.dev/blog/angular-22-upgrade-guide)
